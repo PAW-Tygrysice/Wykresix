@@ -12,6 +12,8 @@
 ###< symfony/framework-bundle ###
 
 .idea
+.DS_Store
+*.db
 
 ###> phpunit/phpunit ###
 /phpunit.xml
