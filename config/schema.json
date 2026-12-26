@@ -12068,12 +12068,12 @@
                             },
                             "max_nesting_level": {
                                 "$ref": "#/$defs/types/integer",
-                                "default": 9223372036854775807,
+                                "default": 2147483647,
                                 "description": "The maximum nesting level for blocks."
                             },
                             "max_delimiters_per_line": {
                                 "$ref": "#/$defs/types/integer",
-                                "default": 9223372036854775807,
+                                "default": 2147483647,
                                 "description": "The maximum number of strong/emphasis delimiters per line."
                             },
                             "slug_normalizer": {
