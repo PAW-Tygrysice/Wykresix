@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    margin: 0;
+    background: #ffffff;
+    color: #4d4d4d;
+    font-family: Inter, sans-serif;
+}
+
+.site-header {
+    padding: 22px 32px;
+    background: #ffffff;
+}
+
+.brand {
+    color: #000000;
+    font-size: 42px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-header h1 {
+    margin: 0 0 4px;
+}
+
+.site-header__intro {
+    margin: 0;
+    color: #474747;
+    font-size: 15px;
+}
+
+.landing {
+    flex: 1;
+    min-height: 680px;
+    padding: 24px 32px;
+    background: #e3e3e3;
+}
+
+.landing__cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+}
+
+.card {
+    padding: 18px;
+    border-radius: 6px;
+    background: #ffffff;
+}
+
+#intro-title {
+    color: #1a1a1a;
+}
+
+#preview-title {
+    color: #262626;
+}
+
+.preview-card__subtitle {
+    color: #525252;
+}
+
+.chart-placeholder {
+    margin-top: 12px;
+    padding: 30px;
+    background: #f3f3f3;
+    text-align: center;
+}
+
+.chart-legend {
+    margin-top: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.chart-legend__dot {
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin-right: 6px;
+    border-radius: 50%;
+}
+
+.chart-legend__dot--income {
+    background: #080808;
+}
+
+.chart-legend__dot--expenses {
+    background: #6f6f6f;
+}
+
+.chart-legend li:first-child {
+    color: #080808;
+}
+
+.cta-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.button {
+    flex: 1;
+    min-height: 40px;
+    padding: 13px 9px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button--secondary {
+    background: #ffffff;
+    color: #212121;
+}
+
+.button--primary {
+    background: #212121;
+    color: #ffffff;
+}
+
+.how-it-works {
+    color: #292929;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.steps {
+    margin: 12px 0 0;
+    color: #4d4d4d;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.site-footer {
+    padding: 14px 20px;
+    border: 1px solid #dbdbdb;
+    background: #ffffff;
+    color: #555555;
+    font-size: 14px;
+}
+
+.footer-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.footer-brand {
+    color: #454545;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.footer-privacy {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 8px 13px;
+    border: 1px solid #b5b5b5;
+    background: #ffffff;
+    font-weight: 500;
+}
+
+@media (min-width: 768px) {
+    .landing__cards {
+        grid-template-columns: minmax(0, 20%) minmax(0, 1fr);
+    }
+
+    .how-it-works {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .steps {
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    .footer-meta {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}

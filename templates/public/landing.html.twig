@@ -1,0 +1,75 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Wykresix — przejrzysta analiza finansów{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    <link rel="stylesheet" href="{{ asset('styles/landing.css') }}">
+{% endblock %}
+
+{% block body %}
+    <header class="site-header">
+        <div class="site-header__inner">
+            <h1>
+                <a class="brand" href="/">Wykresix</a>
+            </h1>
+            <p class="site-header__intro">
+                Zapisuj przychody i wydatki, porównuj wybrane okresy czasowe i śledź swoje cele oszczędnościowe.
+            </p>
+        </div>
+    </header>
+
+    <main class="landing">
+        <div class="landing__cards">
+            <section class="card" aria-labelledby="intro-title">
+                <h2 id="intro-title">Analizuj swoje finanse</h2>
+                <p>Porównuj przychody i wydatki oraz wyznaczaj nowe cele oszczędnościowe.</p>
+            </section>
+
+            <section class="card" aria-labelledby="preview-title">
+                <h2 id="preview-title">Wykres poglądowy</h2>
+                <p class="preview-card__subtitle">
+                    Przychody i wydatki • wrzesień–listopad
+                </p>
+                <div
+                    class="chart-placeholder"
+                    id="preview-chart"
+                    role="img"
+                    aria-label="Miejsce na wykres porównujący przychody i wydatki od września do listopada."
+                >
+                    <p>Podgląd wykresu przychodów i wydatków za okres wrzesień–listopad.</p>
+                </div>
+
+                <ul class="chart-legend" aria-label="Legenda wykresu">
+                    <li>
+                        <span class="chart-legend__dot chart-legend__dot--income" aria-hidden="true"></span>
+                        Przychody
+                    </li>
+                    <li>
+                        <span class="chart-legend__dot chart-legend__dot--expenses" aria-hidden="true"></span>
+                        Wydatki
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <nav class="cta-group" aria-label="Dostęp do aplikacji">
+            <a class="button button--secondary" id="login-cta" href="/login">Zaloguj się</a>
+            <a class="button button--primary" id="register-cta" href="/register">Zarejestruj się</a>
+        </nav>
+
+        <section class="how-it-works" aria-labelledby="how-it-works-title">
+            <h2 id="how-it-works-title">Jak działa Wykresix?</h2>
+            <p class="steps">1. Utwórz kategorię  ·  2. Zapisz wpis  ·  3. Porównaj wyniki</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="footer-meta">
+                <span class="footer-brand">Wykresix</span>
+                <a class="button button--secondary footer-privacy" href="/privacy">Polityka prywatności</a>
+            </div>
+        </div>
+    </footer>
+{% endblock %}
